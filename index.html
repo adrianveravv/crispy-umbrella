@@ -11,7 +11,7 @@
 <body>
 <header class="header">
   <a class="brand" href="#">
-  <img src="logo.png" alt="Logo Brasa Marina" class="brand-logo">
+  <img src="Logo de pez dorado con gorro de chef y olas.png" alt="Logo Brasa Marina" class="brand-logo">
   <span>
     <b>BRASA MARINA</b>
     <small>COCINA COSTERA</small>
@@ -42,9 +42,14 @@
 </main>
 <footer id="contacto"><a class="brand" href="#"><span class="brand-icon">BM</span><span><b>BRASA MARINA</b><small>COCINA COSTERA</small></span></a><p>El sabor de nuestra costa en cada plato.</p><small>© <span id="year"></span> Brasa Marina · Menú digital demostrativo</small></footer>
 <div class="overlay" id="overlay"></div>
-<aside class="drawer" id="drawer" aria-label="Carrito de compras">
- <div class="drawer-head"><div><span class="eyebrow">BRASA MARINA</span><h2>Tu pedido</h2></div><button id="close-cart" class="close">×</button></div>
+<aside class="drawer" id="drawer" aria-label="Carrito de compras" aria-hidden="true">
+ <div class="drawer-head"><div><span class="eyebrow">BRASA MARINA</span><h2>Tu pedido</h2></div><button id="close-cart" class="close" aria-label="Cerrar carrito">×</button></div>
  <div id="cart-items" class="cart-items"></div><div id="empty" class="empty"><b>✦</b><p>Tu carrito está vacío.</p><small>Agrega algo delicioso del menú.</small></div>
+ <div class="order-form">
+  <label for="customer-name">Nombre del cliente</label><input id="customer-name" type="text" autocomplete="name" placeholder="¿A nombre de quién?" required>
+  <label for="order-mode">Modalidad del pedido</label><select id="order-mode"><option>Retiro en restaurante</option><option>Entrega a domicilio</option></select>
+  <label id="order-details-label" for="order-details">Detalle adicional (opcional)</label><textarea id="order-details" rows="2" placeholder="Indica alguna referencia o detalle (opcional)"></textarea>
+ </div>
  <div class="drawer-foot"><div class="total"><span>Total</span><b id="total">$0.00</b></div><button class="whatsapp" id="checkout">Pedir por WhatsApp ↗</button><small>El pedido se enviará para confirmar disponibilidad y entrega.</small></div>
 </aside>
 <script src="script.js"></script>
